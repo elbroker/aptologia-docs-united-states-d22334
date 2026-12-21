@@ -1,0 +1,12 @@
+# 20 Houses for Rent in Trinity, TX Under $2,500
+
+> Houses for Rent in Trinity, TX Under $2,500: 20 listings, from $899. Median $1,325/mo. Prices in USD per month. Figures from active listings, without…
+
+## Data summary
+
+1. How many houses for rent in Trinity, TX under $2,500 are there? 20 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of houses for rent in Trinity, TX under $2,500? There are 20 houses for rent in Trinity, TX under $2,500 today. The median rent is $1,325 per month; 8 in 10 are between $968 and $1,944. Per sq ft: $1.10.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/trinity-tx/houses-under-2500](https://www.aptologia.com/us/rent/trinity-tx/houses-under-2500)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
